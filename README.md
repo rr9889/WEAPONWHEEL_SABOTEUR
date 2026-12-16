@@ -4,6 +4,16 @@
 
 This is a fork of the local MoreSlots 0.8 plugin. It occupies scripts/MoreSlots.asi so only one plugin owns the inventory patches. It also installs a small SABSE mod in SABSE/mods/weaponwheel. The game executable and pack files stay unchanged.
 
+## Install
+
+Download `WeaponWheel-<version>.zip` from [Releases](https://github.com/rr9889/WEAPONWHEEL_SABOTEUR/releases) and unzip it anywhere. You need the GOG version of the game and an ASI loader ([Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases), x86 `dinput8.dll`). SABSE is optional: without it the wheel works and the dagger is switched off.
+
+- **Installer:** close the game and run `Install.bat`. It finds the game or asks for the folder, backs up every file it replaces into `_weaponwheel_backup`, checks each copy and copies the HUD icons out of your own game packs. `Uninstall.bat` puts everything back.
+- **Saboteur Mod Manager (1.5.0 or later):** choose Import…, then Other file…, then pick the zip. The manager reads the zip's `saboteur-mod.toml`, checks the wheel against your other mods and installs it as an update of MoreSlots. Then run `Install-Icons.bat` once for the weapon icons.
+- **By hand:** copy the contents of the zip's `game` folder into the game folder, after backing up `scripts\MoreSlots.asi` and `scripts\MoreSlots.ini`.
+
+The zip contains no game files: the icons are extracted from your copy during installation. `python tools/package.py` builds the zip from this repository.
+
 ## Controls
 
 Hold **Q** for 160 ms. Aim with the mouse, or tap the arrow keys to move one sector at a time. Release Q to select. Releasing in the neutral center, pressing Esc, switching to Tab or losing focus cancels the selection. Esc can also pause the game. The world continues moving while you choose.

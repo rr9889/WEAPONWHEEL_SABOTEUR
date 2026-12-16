@@ -1,0 +1,196 @@
+# Exe gate, regions and hooks of the Weapon Wheel (from DECOMP_ZSABOTEUR/manifests/moreslots.toml, reviewed from source),
+# plus the 0.9.6 dagger step site. tools/package.py adds [mod], [[file]], [meta] and [release] when it builds the release.
+[exe]
+gate = "bytes"
+accepts = ["628cdbb64a5317fe", "7c722494cbae056c"]
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:3 (every patched byte identical in both exes); patch sites check original bytes"
+
+[[region]]
+va = 0x0049db45
+len = 5
+op = "write"
+what = "SITE_A call GetStorageSlot -> stub"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:68,1164"
+
+[[region]]
+va = 0x0049dcd2
+len = 5
+op = "write"
+what = "SITE_B call -> stub"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:70,1164"
+
+[[region]]
+va = 0x005b2d1a
+len = 5
+op = "write"
+what = "melee camera guard call"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:1180"
+
+[[region]]
+va = 0x00fd1c98
+len = 4
+op = "write"
+what = "melee can_equip pointer"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:1181"
+
+[[region]]
+va = 0x0049ace5
+len = 5
+op = "write"
+what = "dagger admission call"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:1190"
+
+[[region]]
+va = 0x0049bcc5
+len = 5
+op = "write"
+what = "stow count call"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:85,1197"
+
+[[region]]
+va = 0x0049dd28
+len = 5
+op = "write"
+what = "drop call"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:87,1200"
+
+[[region]]
+va = 0x0049bd1e
+len = 9
+op = "write"
+what = "stow jmp + nop"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:88,1204"
+
+[[region]]
+va = 0x009bdb6e
+len = 8
+op = "write"
+what = "HUD X shift (only when shift set)"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:213,1218"
+
+[[region]]
+va = 0x009bdb97
+len = 8
+op = "write"
+what = "HUD Y shift (only when shift set)"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:214,1218"
+
+[[region]]
+va = 0x00f8df2c
+len = 4
+op = "write"
+what = "WSInventory vtable entry 0 -> update_hook (refuses if not 0x49DF10)"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:72,1138-1140,1222"
+
+[[region]]
+va = 0x01611818
+len = 2
+op = "write"
+what = "WSInventory ctor resize(10)"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:145"
+
+[[region]]
+va = 0x0049c8e8
+len = 3
+op = "write"
+what = "take-out finish loop bound"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:146"
+
+[[region]]
+va = 0x0049a6ca
+len = 3
+op = "write"
+what = "save loop bound"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:147"
+
+[[region]]
+va = 0x0049bb1b
+len = 3
+op = "write"
+what = "DropAll loop bound"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:148"
+
+[[region]]
+va = 0x00499e77
+len = 3
+op = "write"
+what = "has-items loop bound"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:149"
+
+[[region]]
+va = 0x0049ae85
+len = 5
+op = "write"
+what = "gun-count call site 0"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[region]]
+va = 0x0049a425
+len = 5
+op = "write"
+what = "gun-count call site 1"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[region]]
+va = 0x0049db57
+len = 5
+op = "write"
+what = "gun-count call site 2"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[region]]
+va = 0x00574295
+len = 5
+op = "write"
+what = "gun-count call site 3"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[region]]
+va = 0x00574339
+len = 5
+op = "write"
+what = "gun-count call site 4"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[region]]
+va = 0x00574415
+len = 5
+op = "write"
+what = "gun-count call site 5"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[region]]
+va = 0x005b1185
+len = 5
+op = "write"
+what = "gun-count call site 6"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[region]]
+va = 0x005bc97d
+len = 5
+op = "write"
+what = "gun-count call site 7"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:82,1193"
+
+[[hook]]
+target = "d3d9.IDirect3DDevice9.Present"
+method = "vtable-chain-cas"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/hud/mod.rs:178,376 and src/chain.rs:94 (slot 17)"
+
+[[hook]]
+target = "dinput8.IDirectInputDevice8.GetDeviceState"
+method = "vtable-chain-cas"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/input.rs:109 and src/chain.rs:94 (slot 9)"
+
+[[hook]]
+target = "dinput8.IDirectInputDevice8.GetDeviceData"
+method = "vtable-chain-cas"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/input.rs:110 and src/chain.rs:94 (slot 10)"
+
+[[region]]
+va = 0x0053c170
+len = 5
+op = "write"
+what = "dagger forward step: call -> wheel::step_velocity (0.9.6)"
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:1182; original bytes checked by GATE 0x53c15f (src/lib.rs:172)"
