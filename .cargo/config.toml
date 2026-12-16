@@ -1,0 +1,7 @@
+# The Saboteur is a 32-bit process: the ASI MUST be i686.
+[build]
+target = "i686-pc-windows-msvc"
+
+[target.i686-pc-windows-msvc]
+# Static CRT: no VC++ redistributable needed in the game folder.
+rustflags = ["-C", "target-feature=+crt-static"]

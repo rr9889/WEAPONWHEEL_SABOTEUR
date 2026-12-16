@@ -1,0 +1,240 @@
+17:49:45.164  wheel: restore dagger true
+17:49:45.165  wheel: key 81 only true radius 90
+17:49:45.371  wheel: DirectInput chains 2
+17:50:01.238  wheel: open [("PANZERFAUST", "1 / 0"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:01.256  wheel: rendered
+17:50:03.520  wheel: selected DAGGER
+17:50:03.521  wheel: requested dagger
+17:50:03.622  wheel: admitting dagger into melee slot
+17:50:03.638  wheel: admitting dagger into melee slot
+17:50:03.639  wheel: dagger acquired
+17:50:03.639  wheel: holster
+17:50:03.655  wheel: draw DAGGER from 25
+17:50:03.672  wheel: confirmed DAGGER
+17:50:07.795  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:07.803  wheel: rendered
+17:50:08.366  wheel: selected DAGGER
+17:50:08.367  wheel: draw DAGGER from 25
+17:50:08.382  wheel: confirmed DAGGER
+17:50:12.474  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:12.481  wheel: rendered
+17:50:12.807  wheel: selected DAGGER
+17:50:12.807  wheel: draw DAGGER from 25
+17:50:12.824  wheel: confirmed DAGGER
+17:50:16.329  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:16.337  wheel: rendered
+17:50:16.880  wheel: selected DAGGER
+17:50:16.880  wheel: draw DAGGER from 25
+17:50:16.898  wheel: confirmed DAGGER
+17:50:17.750  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:17.758  wheel: rendered
+17:50:17.917  wheel: selected DAGGER
+17:50:17.917  wheel: confirmed DAGGER
+17:50:20.095  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:20.103  wheel: rendered
+17:50:21.453  wheel: selected PUMP SHOTGUN
+17:50:21.453  wheel: draw PUMP SHOTGUN from 12
+17:50:21.469  wheel: confirmed PUMP SHOTGUN
+17:50:22.794  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "6 / 44"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:22.804  wheel: rendered
+17:50:23.480  wheel: selected SILENCED PPK
+17:50:23.481  wheel: holster
+17:50:23.497  wheel: draw SILENCED PPK from 11
+17:50:23.514  wheel: confirmed SILENCED PPK
+17:50:24.404  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "8 / 52"), ("PUMP SHOTGUN", "0 / 50"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:24.412  wheel: rendered
+17:50:24.471  wheel: cancelled
+17:50:37.326  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "8 / 52"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "40 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "250 / 360"), ("MP40", "160 / 360"), ("LUGER", "32 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:37.335  wheel: rendered
+17:50:43.664  wheel: selected PUMP SHOTGUN
+17:50:43.665  wheel: holster
+17:50:43.681  wheel: draw PUMP SHOTGUN from 2
+17:50:43.698  wheel: confirmed PUMP SHOTGUN
+17:50:44.538  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "6 / 44"), ("HUNTING", "40 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "250 / 360"), ("MP40", "160 / 360"), ("LUGER", "32 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:44.547  wheel: rendered
+17:50:45.126  wheel: selected THOMPSON EXTMAG
+17:50:45.126  wheel: holster
+17:50:45.143  wheel: draw THOMPSON EXTMAG from 14
+17:50:45.160  wheel: confirmed THOMPSON EXTMAG
+17:50:49.434  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 560"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "40 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "36 / 560"), ("MP40", "160 / 560"), ("LUGER", "32 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 560"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:49.443  wheel: rendered
+17:50:50.206  wheel: selected LUGER
+17:50:50.206  wheel: holster
+17:50:50.224  wheel: draw LUGER from 16
+17:50:50.239  wheel: confirmed LUGER
+17:50:52.033  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "40 / 50"), ("MAS REVOLVER", "24 / 144"), ("THOMPSON EXTMAG", "236 / 360"), ("MP40", "160 / 360"), ("LUGER", "6 / 144"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 144"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:52.042  wheel: rendered
+17:50:52.803  wheel: selected HUNTING
+17:50:52.803  wheel: holster
+17:50:52.820  wheel: draw HUNTING from 1
+17:50:52.836  wheel: confirmed HUNTING
+17:50:56.123  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 85"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "236 / 360"), ("MP40", "160 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 85"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:50:56.133  wheel: rendered
+17:50:57.045  wheel: selected SILENCED PPK
+17:50:57.045  wheel: holster
+17:50:57.062  wheel: draw SILENCED PPK from 22
+17:50:57.078  wheel: confirmed SILENCED PPK
+17:51:00.064  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "6 / 52"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "39 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "236 / 360"), ("MP40", "160 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:00.072  wheel: rendered
+17:51:01.288  wheel: selected PANZERFAUST
+17:51:01.288  wheel: holster
+17:51:01.304  wheel: draw PANZERFAUST from 12
+17:51:01.321  wheel: confirmed PANZERFAUST
+17:51:13.111  wheel: open [("PANZERFAUST", "1 / 0"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 58"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "39 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "236 / 360"), ("MP40", "160 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:13.122  wheel: rendered
+17:51:14.268  wheel: selected SILENCED PPK
+17:51:14.268  wheel: holster
+17:51:14.284  wheel: draw SILENCED PPK from 12
+17:51:14.302  wheel: confirmed SILENCED PPK
+17:51:16.127  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "5 / 52"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "39 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "236 / 360"), ("MP40", "160 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:16.137  wheel: rendered
+17:51:19.059  wheel: selected KARBINE SCOPE
+17:51:19.060  wheel: holster
+17:51:19.076  wheel: draw KARBINE SCOPE from 17
+17:51:19.093  wheel: confirmed KARBINE SCOPE
+17:51:39.972  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 57"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "39 / 60"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "236 / 360"), ("MP40", "160 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "5 / 60"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:39.981  wheel: rendered
+17:51:40.894  wheel: selected THOMPSON EXTMAG
+17:51:40.895  wheel: holster
+17:51:40.911  wheel: draw THOMPSON EXTMAG from 16
+17:51:40.928  wheel: confirmed THOMPSON EXTMAG
+17:51:45.291  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 57"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "39 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "160 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:45.300  wheel: rendered
+17:51:46.870  wheel: selected MP40
+17:51:46.870  wheel: holster
+17:51:46.885  wheel: draw MP40 from 15
+17:51:46.903  wheel: confirmed MP40
+17:51:49.884  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 488"), ("SILENCED PPK", "0 / 57"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "39 / 50"), ("MAS REVOLVER", "24 / 120"), ("THOMPSON EXTMAG", "36 / 488"), ("MP40", "30 / 488"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 488"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:49.895  wheel: rendered
+17:51:50.873  wheel: selected MAS REVOLVER
+17:51:50.874  wheel: holster
+17:51:50.890  wheel: draw MAS REVOLVER from 13
+17:51:50.907  wheel: confirmed MAS REVOLVER
+17:51:56.040  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 57"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "39 / 50"), ("MAS REVOLVER", "6 / 136"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "30 / 136"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 136"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:56.048  wheel: rendered
+17:51:57.063  wheel: selected HUNTING
+17:51:57.063  wheel: holster
+17:51:57.079  wheel: draw HUNTING from 17
+17:51:57.096  wheel: confirmed HUNTING
+17:51:58.405  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 57"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:58.413  wheel: rendered
+17:51:58.905  wheel: selected PUMP SHOTGUN
+17:51:58.905  wheel: holster
+17:51:58.922  wheel: draw PUMP SHOTGUN from 14
+17:51:58.939  wheel: confirmed PUMP SHOTGUN
+17:51:59.843  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 57"), ("PUMP SHOTGUN", "5 / 44"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:51:59.850  wheel: rendered
+17:52:00.227  wheel: selected SILENCED PPK
+17:52:00.228  wheel: holster
+17:52:00.244  wheel: draw SILENCED PPK from 16
+17:52:00.261  wheel: confirmed SILENCED PPK
+17:52:01.167  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "7 / 49"), ("PUMP SHOTGUN", "0 / 49"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:01.176  wheel: rendered
+17:52:01.470  wheel: selected MP40 STOCK
+17:52:01.470  wheel: holster
+17:52:01.486  wheel: draw MP40 STOCK from 11
+17:52:01.503  wheel: confirmed MP40 STOCK
+17:52:02.505  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "31 / 328"), ("SILENCED PPK", "0 / 56"), ("PUMP SHOTGUN", "0 / 49"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 328"), ("MP40", "158 / 328"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "15 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 328"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:02.514  wheel: rendered
+17:52:02.975  wheel: selected KARBINE SCOPE
+17:52:02.975  wheel: holster
+17:52:02.992  wheel: draw KARBINE SCOPE from 15
+17:52:03.008  wheel: confirmed KARBINE SCOPE
+17:52:04.048  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 359"), ("SILENCED PPK", "0 / 56"), ("PUMP SHOTGUN", "0 / 49"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 359"), ("MP40", "158 / 359"), ("LUGER", "30 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 359"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:04.058  wheel: rendered
+17:52:04.785  wheel: selected LUGER
+17:52:04.785  wheel: holster
+17:52:04.802  wheel: draw LUGER from 22
+17:52:04.818  wheel: confirmed LUGER
+17:52:05.955  wheel: open [("PANZERFAUST", "0 / 1"), ("MP40 STOCK", "0 / 359"), ("SILENCED PPK", "0 / 56"), ("PUMP SHOTGUN", "0 / 49"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 359"), ("MP40", "158 / 359"), ("LUGER", "7 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 320"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 48"), ("MP44", "160 / 359"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:05.963  wheel: rendered
+17:52:06.459  wheel: cancelled
+17:52:26.317  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 112"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "8 / 112"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 360"), ("MAUSER", "40 / 112"), ("GEWEHR SCOPE SILENCER", "24 / 96"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:26.326  wheel: rendered
+17:52:30.457  wheel: page 2/2
+17:52:30.467  wheel: rendered
+17:52:31.076  wheel: page 1/2
+17:52:31.086  wheel: rendered
+17:52:31.512  wheel: page 2/2
+17:52:31.521  wheel: rendered
+17:52:32.030  wheel: page 1/2
+17:52:32.039  wheel: rendered
+17:52:32.350  wheel: page 2/2
+17:52:32.358  wheel: rendered
+17:52:32.719  wheel: page 1/2
+17:52:32.729  wheel: rendered
+17:52:33.037  wheel: page 2/2
+17:52:33.045  wheel: rendered
+17:52:34.441  wheel: page 1/2
+17:52:34.451  wheel: rendered
+17:52:34.961  wheel: page 2/2
+17:52:34.971  wheel: rendered
+17:52:35.329  wheel: page 1/2
+17:52:35.339  wheel: rendered
+17:52:35.830  wheel: page 2/2
+17:52:35.839  wheel: rendered
+17:52:38.830  wheel: selected RDX DETONATOR
+17:52:38.830  wheel: holster
+17:52:38.846  wheel: draw RDX DETONATOR from 6
+17:52:39.952  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 96"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:39.961  wheel: rendered
+17:52:41.444  wheel: selected DYNAMITE
+17:52:41.445  wheel: draw DYNAMITE from 5
+17:52:41.461  wheel: confirmed DYNAMITE
+17:52:43.003  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "24 / 96"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:43.009  wheel: rendered
+17:52:43.086  wheel: selected GEWEHR SCOPE SILENCER
+17:52:43.086  wheel: holster
+17:52:43.103  wheel: draw GEWEHR SCOPE SILENCER from 20
+17:52:43.119  wheel: confirmed GEWEHR SCOPE SILENCER
+17:52:43.724  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "8 / 112"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:43.731  wheel: rendered
+17:52:44.059  wheel: selected DYNAMITE
+17:52:44.060  wheel: holster
+17:52:44.076  wheel: draw DYNAMITE from 5
+17:52:44.093  wheel: confirmed DYNAMITE
+17:52:53.140  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "20 / 100"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:53.147  wheel: rendered
+17:52:54.280  wheel: selected RDX DETONATOR
+17:52:54.280  wheel: draw RDX DETONATOR from 6
+17:52:55.319  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "20 / 100"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:52:55.326  wheel: rendered
+17:52:56.943  wheel: selected RDX CHARGE
+17:52:56.943  wheel: draw RDX CHARGE from 4
+17:52:56.960  wheel: confirmed RDX CHARGE
+17:53:11.404  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "160 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "20 / 100"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:53:11.413  wheel: rendered
+17:53:13.047  wheel: selected STEN SILENCER
+17:53:13.047  wheel: draw STEN SILENCER from 18
+17:53:13.062  wheel: confirmed STEN SILENCER
+17:53:20.524  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "32 / 456"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "20 / 100"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:53:20.535  wheel: rendered
+17:53:21.529  wheel: selected GEWEHR SCOPE SILENCER
+17:53:21.529  wheel: holster
+17:53:21.548  wheel: draw GEWEHR SCOPE SILENCER from 18
+17:53:21.565  wheel: confirmed GEWEHR SCOPE SILENCER
+17:53:25.875  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "4 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "128 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "6 / 100"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:53:25.886  wheel: rendered
+17:53:26.681  wheel: page 1/2
+17:53:26.693  wheel: rendered
+17:53:27.840  wheel: selected HUNTING
+17:53:27.841  wheel: holster
+17:53:27.857  wheel: draw HUNTING from 11
+17:53:27.873  wheel: confirmed HUNTING
+17:53:36.599  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "5 / 45"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 45"), ("STEN SILENCER", "128 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "6 / 100"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:53:36.610  wheel: rendered
+17:53:37.289  wheel: page 2/2
+17:53:37.299  wheel: rendered
+17:53:37.731  wheel: page 1/2
+17:53:37.740  wheel: rendered
+17:53:38.520  wheel: page 2/2
+17:53:38.531  wheel: rendered
+17:53:40.471  wheel: selected DAGGER
+17:53:40.471  wheel: holster
+17:53:40.487  wheel: draw DAGGER from 25
+17:53:40.504  wheel: confirmed DAGGER
+17:53:43.001  wheel: open [("PANZERFAUST", "0 / 2"), ("MP40 STOCK", "0 / 360"), ("SILENCED PPK", "0 / 60"), ("PUMP SHOTGUN", "0 / 50"), ("HUNTING", "0 / 50"), ("MAS REVOLVER", "22 / 120"), ("THOMPSON EXTMAG", "36 / 360"), ("MP40", "158 / 360"), ("LUGER", "0 / 120"), ("KARBINE SCOPE", "4 / 50"), ("STEN SILENCER", "128 / 360"), ("MAUSER", "40 / 120"), ("GEWEHR SCOPE SILENCER", "6 / 100"), ("MP44", "160 / 360"), ("STICK GRENADE", "1"), ("RDX CHARGE", "1"), ("DYNAMITE", "1"), ("RDX DETONATOR", "1"), ("DAGGER", ""), ("FISTS", "")]
+17:53:43.010  wheel: rendered
+17:53:43.892  wheel: selected DAGGER
+17:53:43.892  wheel: draw DAGGER from 25
+17:53:43.908  wheel: confirmed DAGGER

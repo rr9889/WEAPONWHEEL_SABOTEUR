@@ -1,0 +1,14 @@
+[package]
+name = "moreslots"
+version = "0.9.6"
+edition = "2021"
+description = "MoreSlots.asi - radial equipment wheel and expandable inventory for Sean in The Saboteur (GOG PC)"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
+lto = true
