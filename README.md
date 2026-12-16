@@ -1,5 +1,7 @@
 # Weapon Wheel for The Saboteur · GOG PC
 
+![The weapon wheel open in game: hold Q, aim at a weapon, release to equip](preview/hero.jpg)
+
 This is a fork of the local MoreSlots 0.8 plugin. It occupies scripts/MoreSlots.asi so only one plugin owns the inventory patches. It also installs a small SABSE mod in SABSE/mods/weaponwheel. The game executable and pack files stay unchanged.
 
 ## Controls
