@@ -2,8 +2,8 @@
 # plus the 0.9.6 dagger step site. tools/package.py adds [mod], [[file]], [meta] and [release] when it builds the release.
 [exe]
 gate = "bytes"
-accepts = ["628cdbb64a5317fe", "7c722494cbae056c"]
-evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:3 (every patched byte identical in both exes); patch sites check original bytes"
+accepts = ["628cdbb64a5317fe", "7c722494cbae056c", "c0af25eadc46afa2", "96fc1f38ceda7ef5"]
+evidence = "WEAPONWHEEL_ZSABOTEUR/src/lib.rs:3 (every patched byte identical in both GOG exes); Steam c0af25ea/96fc1f38: tools/verify_sites.py 0 mismatches, all 88 referenced addresses clear of Steam/GOG byte differences (2026-12-22); patch sites check original bytes"
 
 [[region]]
 va = 0x0049db45

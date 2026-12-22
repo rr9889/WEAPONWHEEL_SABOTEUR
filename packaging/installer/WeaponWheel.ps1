@@ -1,4 +1,4 @@
-# Weapon Wheel for The Saboteur - installer / uninstaller (Windows PowerShell 5.1+, no other requirements).
+# Weapon Wheel for The Saboteur (Steam package) - installer / uninstaller (Windows PowerShell 5.1+, no other requirements).
 # Run through Install.bat / Uninstall.bat, or:  powershell -ExecutionPolicy Bypass -File WeaponWheel.ps1 install|uninstall|status [-Game "D:\Games\The Saboteur"]
 # What it does: finds the game, backs up every file it will replace into <game>\_weaponwheel_backup\<time>\, copies the files from ..\game\,
 # checks every copy against files.txt, and extracts the HUD icons from YOUR game's own packs (nothing from the game is shipped).
@@ -15,8 +15,31 @@ function Say([string]$m, [string]$c = 'Gray') { Write-Host $m -ForegroundColor $
 function Digest([string]$f) { (Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash.ToLower() }
 function Test-Game([string]$d) { $d -and (Test-Path -LiteralPath (Join-Path $d 'Saboteur.exe')) }
 
+function Get-SteamLibraries {
+    # Steam install folder from the registry, plus every library listed in steamapps\libraryfolders.vdf
+    $roots = New-Object System.Collections.Generic.List[string]
+    $p = (Get-ItemProperty 'HKCU:\SOFTWARE\Valve\Steam' -ErrorAction SilentlyContinue).SteamPath; if ($p) { $roots.Add(($p -replace '/', '\')) }
+    foreach ($k in 'HKLM:\SOFTWARE\WOW6432Node\Valve\Steam', 'HKLM:\SOFTWARE\Valve\Steam') {
+        $p = (Get-ItemProperty $k -ErrorAction SilentlyContinue).InstallPath; if ($p) { $roots.Add($p) }
+    }
+    $roots.Add('C:\Program Files (x86)\Steam')
+    $libs = New-Object System.Collections.Generic.List[string]
+    foreach ($r in $roots) {
+        $libs.Add($r)
+        $vdf = Join-Path $r 'steamapps\libraryfolders.vdf'
+        if (Test-Path -LiteralPath $vdf) {
+            foreach ($m in [regex]::Matches((Get-Content -LiteralPath $vdf -Raw), '"path"\s+"([^"]+)"')) { $libs.Add(($m.Groups[1].Value -replace '\\\\', '\')) }
+        }
+    }
+    $libs | Select-Object -Unique
+}
+
 function Find-Game {
     $c = New-Object System.Collections.Generic.List[string]
+    # Steam first: this is the Steam package. Use -Game "<folder>" to pick another copy.
+    $u = (Get-ItemProperty 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 24880' -ErrorAction SilentlyContinue).InstallLocation
+    if ($u) { $c.Add($u) }
+    foreach ($l in Get-SteamLibraries) { $c.Add((Join-Path $l 'steamapps\common\The Saboteur')) }
     foreach ($k in 'HKLM:\SOFTWARE\WOW6432Node\GOG.com\Games\*', 'HKLM:\SOFTWARE\GOG.com\Games\*') {
         Get-ItemProperty $k -ErrorAction SilentlyContinue | Where-Object { $_.gameName -like 'The Saboteur*' -and $_.path } | ForEach-Object { $c.Add($_.path) }
     }
@@ -65,7 +88,8 @@ function Extract-Icons([string]$g) {
     $tmp = Join-Path $env:TEMP ("weaponwheel_icons_" + [guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Force $tmp | Out-Null
     try {
-        foreach ($src in @(@('Global\patchdynamic0.megapack', 'crc:0xC5FFB73B'), @('France\patchmega.megapack', '#0'))) {
+        # GOG patch packs first; Steam has no patch packs, its icons are in the base Global\Dynamic0.megapack (same sub-pack key)
+        foreach ($src in @(@('Global\patchdynamic0.megapack', 'crc:0xC5FFB73B'), @('France\patchmega.megapack', '#0'), @('Global\Dynamic0.megapack', 'crc:0xC5FFB73B'))) {
             if (-not $missing.Count) { break }
             $pack = Join-Path $g $src[0]
             if (-not (Test-Path -LiteralPath $pack)) { continue }
@@ -91,15 +115,17 @@ function Extract-Icons([string]$g) {
 function Install([string]$g) {
     $exe = Join-Path $g 'Saboteur.exe'
     if ((Get-Sections $exe) -contains '.bind') {
-        throw 'This is the Steam version of The Saboteur. Its Saboteur.exe is DRM-wrapped and the plugin cannot patch it. The Weapon Wheel supports the GOG version.'
+        throw 'This Saboteur.exe is wrapped with Steam DRM (.bind section), so the plugin cannot check or patch it. The current Steam release is not wrapped; verify the game files in Steam and try again.'
     }
     $loaders = @('dinput8.dll', 'winmm.dll', 'version.dll', 'dsound.dll', 'xinput1_3.dll') | Where-Object { Test-Path -LiteralPath (Join-Path $g $_) }
+    $steamStock = (Digest $exe) -eq 'c0af25eadc46afa209d2c0cbc2bd6bdfcaf0a9d1c760d56fa0b65928aa563900'
     $sabse = Test-Path -LiteralPath (Join-Path $g 'scripts\SABSE.asi')
     $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
     $root = Join-Path $g '_weaponwheel_backup'
     $bk = Join-Path $root $stamp
     $receipt = New-Object System.Collections.Generic.List[string]
-    $list = @(Read-List | Where-Object { $sabse -or -not $_.Path.StartsWith('SABSE\') })
+    # the bundled ASI loader (dinput8.dll) is installed only when the game has no loader yet
+    $list = @(Read-List | Where-Object { ($sabse -or -not $_.Path.StartsWith('SABSE\')) -and (-not $loaders -or $_.Path -ne 'dinput8.dll') })
     New-Item -ItemType Directory -Force $bk | Out-Null
     foreach ($f in $list) {                                    # 1. back up everything first
         $dst = Join-Path $g $f.Path
@@ -144,9 +170,10 @@ function Install([string]$g) {
     Say ''
     Say "$Mod installed into $g" Green
     Say "  Backup of the files it replaced: $bk"
-    if (-not $loaders) {
-        Say '  NOTE: no ASI loader found. The game will not load the plugin until you add one: download Ultimate ASI Loader' Yellow
-        Say '        (https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases, the x86 dinput8.dll) and put dinput8.dll next to Saboteur.exe.' Yellow
+    if (-not $loaders) { Say '  No ASI loader was found, so the bundled one was added (dinput8.dll = Ultimate ASI Loader 9.7.4, MIT).' }
+    if ($steamStock -and -not (Test-Path -LiteralPath (Join-Path $g 'scripts\SaboteurSkipIntro.asi'))) {
+        Say '  NOTE: the unmodified Steam game can crash at start-up on CPUs with many threads (seen with 16), with or without' Yellow
+        Say '        this mod. SKIPINTRO_SABOTEUR 1.2.2 fixes that in memory (HighCoreFix). Install it if the game will not start.' Yellow
     }
     if (-not $sabse) { Say '  SABSE is not installed, so the dagger is switched off (WheelDagger=0). The wheel itself works without it.' Yellow }
     Say '  In game: hold Q, aim with the mouse, release to equip.'
@@ -158,12 +185,15 @@ function Uninstall([string]$g) {
     if (-not (Test-Path -LiteralPath $latest)) { throw "No Weapon Wheel install by this installer was found in $g (nothing to undo)." }
     $stamp = (Get-Content -LiteralPath $latest -First 1).Trim()
     $bk = Join-Path $root $stamp
-    $kept = @()
+    $kept = @(); $loaderKept = $false
     foreach ($line in Get-Content -LiteralPath (Join-Path $bk 'receipt.txt')) {
         $p = $line -split "`t"; $rel = $p[0]; $how = $p[1]; $sha = $p[2]
         $dst = Join-Path $g $rel
         $changed = (Test-Path -LiteralPath $dst) -and ((Digest $dst) -ne $sha)
         if ($changed) { $kept += $rel; continue }                # you changed it after installing: leave yours alone
+        if ($rel -eq 'dinput8.dll' -and @(Get-ChildItem -LiteralPath (Join-Path $g 'scripts') -Filter *.asi -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'MoreSlots.asi' }).Count) {
+            $loaderKept = $true; continue
+        }
         if ($how -eq 'replaced') {
             Copy-Item -LiteralPath (Join-Path $bk $rel) -Destination $dst -Force
         } elseif (Test-Path -LiteralPath $dst) {
@@ -178,6 +208,7 @@ function Uninstall([string]$g) {
     Say ''
     Say "$Mod removed: the files it replaced are back." Green
     foreach ($k in $kept) { Say "  kept $k (changed after install; the original is in $bk)" Yellow }
+    if ($loaderKept) { Say '  kept dinput8.dll (the ASI loader this mod added): other ASI mods in scripts\ still need it' Yellow }
 }
 
 try {
